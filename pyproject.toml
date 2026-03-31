@@ -1,0 +1,11 @@
+[project]
+name = "police-report-generator"
+version = "0.1.0"
+description = "police report generator"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "google-cloud-storage>=3.9.0",
+    "google-genai>=1.66.0",
+    "typer>=0.24.1",
+]
